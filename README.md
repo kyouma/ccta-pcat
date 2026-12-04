@@ -44,7 +44,8 @@ python 05_qc_generate.py --ids 961  # контекст фрагментов на
 ## Данные
 
 - КТ ImageCAS: `/srv/fast1/y.pchelitsev/datasets/ImageCAS/data`
-- ImageCAS-X: `/srv/fast1/y.pchelitsev/datasets/ImageCAS-X`
+- ImageCAS-X: `/srv/fast1/y.pchelitsev/datasets/ImageCAS-X/V3` (по умолчанию;
+  V1 лежит рядом в `.../ImageCAS-X/V1`, переключение — `IMAGECASX_ROOT`)
 
 Пути заданы в `generator/common.py`. Артефакты прогонов (`out/`, `*.nii.gz`,
 `*.tif`) не версионируются — воспроизводятся командами выше.

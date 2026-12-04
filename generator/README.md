@@ -22,10 +22,11 @@
 - Python-окружение: `python` (`numpy`, `scipy`, `networkx`, `nibabel`, `vtk`, `tifffile`, `matplotlib`).
 - Данные (нативные сетки, ресемплинга нет):
   - КТ ImageCAS: `/srv/fast1/y.pchelitsev/datasets/ImageCAS/data`
-  - ImageCAS-X: `/srv/fast1/y.pchelitsev/datasets/ImageCAS-X`
-    (`segmentations/`, `centerlines/`, `filelist/`)
+  - ImageCAS-X: `/srv/fast1/y.pchelitsev/datasets/ImageCAS-X/V3`
+    (`segmentations/`, `centerlines/`, `filelist/`; версия V1 — в `.../ImageCAS-X/V1`)
 
-Пути заданы в начале `common.py`.
+Пути заданы в начале `common.py`; версия выбирается переменной окружения
+`IMAGECASX_ROOT` (по умолчанию V3).
 
 ## Быстрый старт
 

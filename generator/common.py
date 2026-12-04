@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import zlib
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -28,7 +29,12 @@ from scipy.spatial import cKDTree
 SEED = 42  # базовый seed; от него детерминированно выводятся локальные rng
 
 IMAGECAS_CT = Path("/srv/fast1/y.pchelitsev/datasets/ImageCAS/data")
-IMAGECASX = Path("/srv/fast1/y.pchelitsev/datasets/ImageCAS-X")
+# Версия ImageCAS-X: по умолчанию V3 (2026-11-02); V1 лежит рядом в ImageCAS-X/V1.
+# Переключение без правки кода: IMAGECASX_ROOT=/path/to/ImageCAS-X/V1 python ...
+IMAGECASX = Path(os.environ.get(
+    "IMAGECASX_ROOT",
+    "/srv/fast1/y.pchelitsev/datasets/ImageCAS-X/V3",
+))
 OUT = Path(__file__).resolve().parent / "out"
 
 # Официальный справочник сегментов ImageCAS-X (совпадает с code/evaluate.py).
